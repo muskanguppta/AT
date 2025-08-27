@@ -1,0 +1,301 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "firstName": "System",
+      "lastName": "Admin",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "john",
+      "password": "john123",
+      "firstName": "John",
+      "lastName": "Doe",
+      "role": "user"
+    },
+    {
+      "id": "0bc2",
+      "username": "muskan",
+      "email": "muskan@gmail.com",
+      "password": "muskanpass",
+      "role": "user",
+      "firstName": "",
+      "lastName": ""
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "title": "Angular Basics",
+      "subtitle": "A beginner’s guide to Angular framework",
+      "description": "Learn the fundamentals of Angular including components, templates, and services.",
+      "authorId": "a1",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.5,
+      "reviewCount": 1200,
+      "enrollmentCount": 5500,
+      "difficulty": "Beginner",
+      "durationText": "6 weeks",
+      "skills": ["Angular", "TypeScript", "RxJS", "Components"]
+    },
+    {
+      "id": "c2",
+      "title": "Node.js Essentials",
+      "subtitle": "Backend development with Node.js",
+      "description": "Understand Node.js runtime, async programming, and build APIs.",
+      "authorId": "a2",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.6,
+      "reviewCount": 980,
+      "enrollmentCount": 4300,
+      "difficulty": "Intermediate",
+      "durationText": "4 weeks",
+      "skills": ["Node.js", "Express", "APIs", "JavaScript"]
+    },
+    {
+      "id": "c3",
+      "title": "React for Beginners",
+      "subtitle": "Get started with React.js",
+      "description": "Learn to build dynamic UI with React components, hooks, and state management.",
+      "authorId": "a3",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.7,
+      "reviewCount": 1500,
+      "enrollmentCount": 7200,
+      "difficulty": "Beginner",
+      "durationText": "5 weeks",
+      "skills": ["React", "Hooks", "JSX", "Frontend Development"]
+    },
+    {
+      "id": "c4",
+      "title": "Advanced React Patterns",
+      "subtitle": "Master React design patterns",
+      "description": "Dive deeper into React with context API, HOCs, and performance optimization.",
+      "authorId": "a4",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.8,
+      "reviewCount": 890,
+      "enrollmentCount": 3100,
+      "difficulty": "Advanced",
+      "durationText": "6 weeks",
+      "skills": ["React", "Context API", "HOC", "Performance"]
+    },
+    {
+      "id": "c5",
+      "title": "Python for Data Science",
+      "subtitle": "Learn Python with data analysis",
+      "description": "Data science foundations with Python, Pandas, NumPy, and visualization.",
+      "authorId": "a5",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.9,
+      "reviewCount": 2100,
+      "enrollmentCount": 8900,
+      "difficulty": "Beginner",
+      "durationText": "8 weeks",
+      "skills": ["Python", "Pandas", "NumPy", "Matplotlib"]
+    },
+    {
+      "id": "c6",
+      "title": "Machine Learning Fundamentals",
+      "subtitle": "Supervised and unsupervised learning",
+      "description": "Understand ML concepts, algorithms, and model evaluation.",
+      "authorId": "a6",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.7,
+      "reviewCount": 1600,
+      "enrollmentCount": 6400,
+      "difficulty": "Intermediate",
+      "durationText": "10 weeks",
+      "skills": ["Machine Learning", "Scikit-learn", "Data Modeling", "Python"]
+    },
+    {
+      "id": "c7",
+      "title": "Deep Learning with TensorFlow",
+      "subtitle": "Neural networks and TensorFlow",
+      "description": "Implement deep learning models using TensorFlow and Keras.",
+      "authorId": "a7",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.6,
+      "reviewCount": 1100,
+      "enrollmentCount": 5000,
+      "difficulty": "Advanced",
+      "durationText": "12 weeks",
+      "skills": ["TensorFlow", "Keras", "Neural Networks", "Deep Learning"]
+    },
+    {
+      "id": "c8",
+      "title": "SQL for Data Analysis",
+      "subtitle": "Query databases effectively",
+      "description": "Learn SQL to extract, analyze, and manipulate data.",
+      "authorId": "a8",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.4,
+      "reviewCount": 950,
+      "enrollmentCount": 4200,
+      "difficulty": "Beginner",
+      "durationText": "3 weeks",
+      "skills": ["SQL", "Data Analysis", "Joins", "Queries"]
+    },
+    {
+      "id": "c9",
+      "title": "Cloud Computing with AWS",
+      "subtitle": "Learn AWS cloud services",
+      "description": "Hands-on introduction to AWS services like EC2, S3, and Lambda.",
+      "authorId": "a9",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.6,
+      "reviewCount": 1250,
+      "enrollmentCount": 4700,
+      "difficulty": "Intermediate",
+      "durationText": "6 weeks",
+      "skills": ["AWS", "Cloud Computing", "Lambda", "EC2"]
+    },
+    {
+      "id": "c10",
+      "title": "Docker and Kubernetes",
+      "subtitle": "Containerization and orchestration",
+      "description": "Learn Docker fundamentals and orchestration with Kubernetes.",
+      "authorId": "a10",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.8,
+      "reviewCount": 1750,
+      "enrollmentCount": 6900,
+      "difficulty": "Advanced",
+      "durationText": "8 weeks",
+      "skills": ["Docker", "Kubernetes", "DevOps", "Containers"]
+    },
+    {
+      "id": "c11",
+      "title": "Cybersecurity Basics",
+      "subtitle": "Introduction to security principles",
+      "description": "Fundamentals of information security, threats, and defenses.",
+      "authorId": "a11",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.3,
+      "reviewCount": 850,
+      "enrollmentCount": 3200,
+      "difficulty": "Beginner",
+      "durationText": "5 weeks",
+      "skills": ["Cybersecurity", "Threats", "Defense", "Networking"]
+    },
+    {
+      "id": "c12",
+      "title": "UI/UX Design Fundamentals",
+      "subtitle": "Designing user experiences",
+      "description": "Learn basics of user interface and experience design.",
+      "authorId": "a12",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.5,
+      "reviewCount": 1020,
+      "enrollmentCount": 4100,
+      "difficulty": "Beginner",
+      "durationText": "6 weeks",
+      "skills": ["UI Design", "UX Research", "Wireframing", "Prototyping"]
+    },
+    {
+      "id": "c13",
+      "title": "Business Analytics",
+      "subtitle": "Data-driven decision making",
+      "description": "Apply data analysis to improve business outcomes.",
+      "authorId": "a13",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.4,
+      "reviewCount": 930,
+      "enrollmentCount": 3700,
+      "difficulty": "Intermediate",
+      "durationText": "7 weeks",
+      "skills": ["Analytics", "Excel", "Data Visualization", "Business Strategy"]
+    },
+    {
+      "id": "c14",
+      "title": "Data Visualization Mastery",
+      "subtitle": "Tell stories with data",
+      "description": "Learn Tableau, PowerBI, and D3.js for data storytelling.",
+      "authorId": "a14",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.7,
+      "reviewCount": 1450,
+      "enrollmentCount": 6300,
+      "difficulty": "Intermediate",
+      "durationText": "9 weeks",
+      "skills": ["Tableau", "PowerBI", "D3.js", "Data Storytelling"]
+    },
+    {
+      "id": "c15",
+      "title": "Artificial Intelligence Concepts",
+      "subtitle": "AI foundations and applications",
+      "description": "Understand key AI concepts including NLP and robotics.",
+      "authorId": "a15",
+      "provider": {
+        "name": "LinkedIn",
+        "logoUrl": "https://i.imgur.com/your-linkedin-logo.png"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQiWT3gPpPk/maxresdefault.jpg",
+      "rating": 4.6,
+      "reviewCount": 1180,
+      "enrollmentCount": 4800,
+      "difficulty": "Advanced",
+      "durationText": "12 weeks",
+      "skills": ["Artificial Intelligence", "NLP", "Robotics", "Cognitive Systems"]
+    }
+  ]
+}

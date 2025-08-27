@@ -1,0 +1,52 @@
+<div class="container">
+  <div class="left-section">
+    <a href="https://ibb.co/B2Hf3LvT"><img src="https://i.ibb.co/1GY0QZBR/Sidekick-Chat-2025-08-27-11-37-29-UTC.png" alt="img" border="0" /></a>
+    
+  </div>
+
+  <div class="right-section">
+    <div class="form-box">
+      <h2 class="product-name">Product Name</h2>
+      <h3 class="signup-title">Welcome!</h3>
+      <p class="subtitle">Sign in to your Learning account</p>
+
+      <form (ngSubmit)="login()">
+        <input
+          type="text"
+          placeholder="User Name"
+          [(ngModel)]="username"
+          name="username"
+          required
+        />
+
+        <div class="password-wrapper">
+          <input
+            type="password"
+            placeholder="Password"
+            [(ngModel)]="password"
+            name="password"
+            required
+          />
+          <span class="eye-icon"></span>
+        </div>
+
+        <div class="checkbox">
+          <div class="options-row">
+            <label class="remember">
+              <input type="checkbox" [(ngModel)]="agree" name="agree" />
+              Remember Me
+            </label>
+            <a href="#" class="forgot">Forgot Password?</a>
+          </div>
+        </div>
+
+        <button type="submit" class="register-btn">Sign in</button>
+      </form>
+
+      <p class="login-text">
+        Don't have an Account?
+        <a href="#">Register now</a>
+      </p>
+    </div>
+  </div>
+</div>

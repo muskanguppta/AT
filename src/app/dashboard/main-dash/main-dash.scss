@@ -1,0 +1,33 @@
+.stats-section {
+  display: flex;
+  justify-content: space-around; /* equal space around each card */
+  align-items: center;       
+  gap: 20px;
+  margin-bottom: 30px;
+  width: 85%;
+
+}
+.stat-card {
+    
+  flex: 1;
+  background: #222;
+  color: #fff;
+  padding-left: 16px;
+  border-radius: 12px;
+  text-align: left;
+  font-display: 50px;
+  
+}
+
+.top-div {
+  height: 130px;
+  width: 100%;
+  background-color: rgb(71, 122, 71);
+  margin-bottom: 30px;
+  font-size: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* center content vertically + horizontally */
+  border-radius: 8px;
+  color: #fff;
+}

@@ -1,0 +1,54 @@
+<div class="container">
+  <div class="left-section">
+    <img src="assets/img1.png" alt="Illustration" />
+  </div>
+
+  <div class="right-section">
+    <div class="form-box">
+      <h2 class="product-name">Product Name</h2>
+      <h3 class="signup-title">Sign up</h3>
+      <p class="subtitle">Enter details mentioned below</p>
+
+      <form (ngSubmit)="register()">
+        <input
+          type="text"
+          placeholder="User Name"
+          [(ngModel)]="username"
+          name="username"
+          required
+        />
+
+        <input
+          type="email"
+          placeholder="Email"
+          [(ngModel)]="email"
+          name="email"
+          required
+        />
+
+        <div class="password-wrapper">
+          <input
+            type="password"
+            placeholder="Password"
+            [(ngModel)]="password"
+            name="password"
+            required
+          />
+          <span class="eye-icon"></span>
+        </div>
+
+        <div class="checkbox">
+          <input type="checkbox" [(ngModel)]="agree" name="agree" />
+          <label>I agree to the terms and conditions by signing up</label>
+        </div>
+
+        <button type="submit" class="register-btn">Register</button>
+      </form>
+
+      <p class="login-text">
+        Already have an Account?
+        <a href="#">Login</a>
+      </p>
+    </div>
+  </div>
+</div>

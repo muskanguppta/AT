@@ -1,0 +1,66 @@
+<header class="topbar">
+  <!-- Left: Product name -->
+  <div class="brand">
+    <span class="brand-text">{{ productName }}</span>
+  </div>
+
+  <!-- Center: Search -->
+  <div class="search-wrap">
+    <span class="search-icon" aria-hidden="true">
+      <!-- magnifier svg -->
+      <svg viewBox="0 0 24 24"><path
+        d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79L20 21.5l1.5-1.5-6-6zM4 9.5C4 6.46 6.46 4 9.5 4S15 6.46 15 9.5 12.54 15 9.5 15 4 12.54 4 9.5z"
+        /></svg>
+    </span>
+    <input
+      type="text"
+      placeholder="Search Courses"
+      [(ngModel)]="searchText"
+      (input)="onSearchChange()"
+      (focus)="onSearchChange()"
+    />
+    <button class="clear-btn" *ngIf="searchText" (click)="clearSearch()" aria-label="Clear search">
+      ×
+    </button>
+
+    <!-- Autocomplete -->
+    <ul class="suggestion-list" *ngIf="showSuggestions">
+      <li *ngFor="let s of suggestions" (click)="selectSuggestion(s)">
+        {{ s.title }}
+      </li>
+    </ul>
+  </div>
+
+  <!-- Right: notifications + profile -->
+  <div class="right-side">
+    <button class="bell-btn" aria-label="Notifications">
+      <!-- bell svg -->
+      <svg viewBox="0 0 24 24"><path
+          d="M12 22a2 2 0 0 0 2-2H10a2 2 0 0 0 2 2zm6-6V9a6 6 0 1 0-12 0v7L4 18v1h16v-1l-2-2z"
+        /></svg>
+      <span class="badge" *ngIf="notificationCount > 0">{{ notificationCount }}</span>
+    </button>
+
+    <div class="profile" (click)="toggleProfileMenu()">
+      <img class="avatar" [src]="user?.avatarUrl || 'assets/images/avatar.png'" alt="User avatar" />
+      <div class="menu" *ngIf="showProfileMenu">
+        <div class="menu-head">
+          <img class="avatar lg" [src]="user?.avatarUrl || 'assets/images/avatar.png'" alt="User avatar" />
+          <div class="meta">
+            <div class="name">{{ displayName || 'Harry Shimron' }}</div>
+            <div class="role">{{ user?.role || 'DC Software Engineer II' }}</div>
+            <div class="track">Track: {{ user?.track || 'Design' }}</div>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <nav class="menu-links">
+          <a routerLink="/profile">My Profile</a>
+          <a routerLink="/admin">Admin Console</a>
+          <a routerLink="/my-courses">My Courses</a>
+          <a routerLink="/blog">Blog</a>
+          <a routerLink="/logout">Log Out</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>

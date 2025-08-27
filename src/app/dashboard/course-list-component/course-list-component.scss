@@ -1,0 +1,10 @@
+.course-carousel {
+  margin: 30px 0;
+}
+.carousel-container {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  justify-content: space-around;
+}

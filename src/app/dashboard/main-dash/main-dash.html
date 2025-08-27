@@ -1,0 +1,22 @@
+<app-header></app-header>
+<div class="top-div">Lorem, ipsum.</div>
+<div class="stats-section">
+  <div class="stat-card">
+    <h4>My Goals</h4>
+    <h1>8</h1>
+    <h6>View All</h6>
+  </div>
+  <div class="stat-card">
+    <h4>Enrolled Courses</h4>
+    <h1>8</h1>
+    <h6>View All</h6>
+  </div>
+  <div class="stat-card">
+    <h4>Certificates Earned</h4>
+    <h1>8</h1>
+    <h6>Download</h6>
+  </div>
+</div>
+
+<app-course-list [title]="'Last Viewed Courses'" [courses]="lastViewedCourses"></app-course-list>
+<app-course-list [title]="'Newly Launched'" [courses]="newlyLaunchedCourses"></app-course-list>

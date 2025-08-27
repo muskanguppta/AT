@@ -1,0 +1,15 @@
+<div class="course-card">
+  <div class="thumbnail">
+    <img [src]="course.thumbnailUrl" [alt]="course.title" />
+  </div>
+  <h3>{{ course.title }}</h3>
+  <!-- <div class="provider">
+    <img [src]="course.provider.logoUrl" [alt]="course.provider.name" />
+    <span>{{ course.provider.name }}</span>
+  </div> -->
+  <p>{{ course.subtitle }}</p>
+  <div class="meta">
+    <span> {{ course.rating }}⭐ ({{ course.reviewCount }} reviews | {{ course.enrollmentCount }} Enrolled)</span>
+    <span>{{ course.difficulty }} - {{ course.durationText }}</span>
+  </div>
+</div>
