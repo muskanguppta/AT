@@ -10,6 +10,21 @@
   flex-direction: column;
   justify-content: space-between; /* distribute content inside */
 }
+.thumbnail {
+  position: relative; /* needed for overlay */
+}
+
+.progress-badge {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: green;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+}
 
 .thumbnail img {
   width: 100%;

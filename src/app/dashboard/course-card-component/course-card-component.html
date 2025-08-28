@@ -1,6 +1,7 @@
 <div class="course-card">
   <div class="thumbnail">
     <img [src]="course.thumbnailUrl" [alt]="course.title" />
+    <div class="progress-badge"><!--{{ course.progress || 50 }}-->50% Complete</div>
   </div>
   <h3>{{ course.title }}</h3>
   <!-- <div class="provider">
